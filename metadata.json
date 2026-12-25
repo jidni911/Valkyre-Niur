@@ -1,0 +1,6 @@
+{
+  "name": "Valkyrie Nuir — Character Dossier",
+  "description": "A dark fantasy web novel character introduction exploring Valkyrie Nuir's tragic past and unmatched combat mastery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

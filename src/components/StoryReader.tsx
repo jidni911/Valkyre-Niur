@@ -60,12 +60,19 @@ export function StoryReader({
       className="fade-panel flex h-full flex-col border-t border-[#EAE4D9]/12 pt-8 lg:border-t-0 lg:pt-0"
     >
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#EAE4D9]/12 pb-5">
-        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs tracking-[0.04em] text-[#A69D8F]">
-          <span className="font-mono text-[#C6B292] tabular-nums">
-            Chapter {story.number} / {String(totalCount).padStart(2, '0')}
-          </span>
-          <span aria-hidden="true" className="text-[#857C6F]">·</span>
-          <span>{story.readTime} read</span>
+        <div className="flex flex-col gap-1">
+          <p className="text-[11px] tracking-[0.05em] text-[#857C6F]">
+            {story.act}
+          </p>
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs tracking-[0.03em] text-[#A69D8F]">
+            <span className="font-mono text-[#C6B292] tabular-nums">
+              Chapter {story.number} / {String(totalCount).padStart(2, '0')}
+            </span>
+            <span aria-hidden="true" className="text-[#857C6F]">·</span>
+            <span>{story.focus}</span>
+            <span aria-hidden="true" className="text-[#857C6F]">·</span>
+            <span>{story.readTime} read</span>
+          </div>
         </div>
 
         <div

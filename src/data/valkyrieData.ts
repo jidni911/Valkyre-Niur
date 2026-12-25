@@ -31,7 +31,7 @@ export const DOSSIER_ENTRIES: DossierEntry[] = [
 ];
 
 export const INTRODUCTION_PARAGRAPHS: string[] = [
-  'When life was warm, everyone adored Nuir—friends, neighbors, and relatives filled the room around her laugh. The week her father fell sick and nearly everything vanished, those same chairs slowly emptied out, leaving her to do everything alone.',
-  'For a year and a half she carried the whole house through monsoon rain, morning checkups, quiet weddings, late tuitions, and dark load-shedding nights when her mother fell sick too.',
-  'No one came back to lift the weight. She stopped waiting, built herself quietly in the dark, and rose tall enough that the whole room went still the day she walked back in.',
+  'Three acts. Seven chapters. A bright Friday afternoon with yellow chalk along a balcony railing—before a single phone call empties out a crowded flat in Mirpur.',
+  'Inside these pages are the people who stayed in photographs rather than doorways, the mornings stuck behind Farmgate traffic with a brown report file, the mistakes that hurt, and the tired girl who snapped once in a clinic corridor and hated herself for it.',
+  'Not a superhero. Just Nuir—breaking quietly, rebuilding slowly under a yellow desk lamp, and remembering who handed her ginger tea in the rain.',
 ];

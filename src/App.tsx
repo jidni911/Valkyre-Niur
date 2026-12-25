@@ -188,15 +188,15 @@ export default function App() {
                   </h1>
 
                   <p className="mt-4 font-display text-[clamp(1.3rem,2.2vw,1.85rem)] italic leading-snug text-[#C6B292]">
-                    Loved by everyone when the sky was clear. Left completely alone when it broke. Watch her rise taller than all of them.
+                    A yellow chalk line on a Dhaka balcony, the people who vanished when the phone stopped ringing, and the long quiet road back to morning.
                   </p>
 
                   <div className="mt-7 h-px w-24 bg-[#B9382C]" aria-hidden="true" />
 
                   <p className="mt-7 max-w-[56ch] text-[16.5px] leading-[1.8] tracking-[0.01em] text-[#D7CFC2]">
-                    Seven chapters following Nuir through chalk plans, empty rooms, wet Dhaka
-                    mornings, polite weddings, dark load-shedding nights—and the quiet strength that
-                    lifted her above every roof in the city.
+                    Told across three acts and seven chapters—following Nuir through anger,
+                    exhaustion, bad bets, stubborn nights under a desk lamp, and a quiet return to
+                    the corner tea stall where it began.
                   </p>
                 </div>
 
@@ -271,65 +271,79 @@ export default function App() {
                   <span className="text-xs text-[#857C6F]">Arrow keys navigate</span>
                 </div>
 
-                <ol className="mt-2 divide-y divide-[#EAE4D9]/8">
-                  {ALL_STORIES.map((story) => {
-                    const isActive = story.id === activeStory.id;
-                    const isSaved = savedIds.includes(story.id);
-                    const isRead = readIds.includes(story.id);
-
+                <div className="mt-3 space-y-6">
+                  {Array.from(new Set(ALL_STORIES.map((s) => s.act))).map((act) => {
+                    const chapters = ALL_STORIES.filter((s) => s.act === act);
                     return (
-                      <li key={story.id}>
-                        <button
-                          type="button"
-                          onClick={() => selectStory(story.id, false)}
-                          className={`flex w-full items-start justify-between gap-3 px-2.5 py-4 text-left transition-colors duration-150 cursor-pointer ${
-                            isActive
-                              ? 'bg-[#1A1714] text-[#F2ECE2]'
-                              : 'text-[#A69D8F] hover:bg-[#141210] hover:text-[#EAE4D9]'
-                          }`}
-                        >
-                          <div className="flex min-w-0 items-baseline gap-3">
-                            <span
-                              className={`font-mono text-[11px] tabular-nums shrink-0 ${
-                                isActive ? 'text-[#B9382C]' : 'text-[#857C6F]'
-                              }`}
-                            >
-                              {story.number}
-                            </span>
-                            <div className="min-w-0">
-                              <p
-                                className={`font-display text-[1.25rem] leading-snug ${
-                                  isActive ? 'text-[#F2ECE2]' : 'text-[#D7CFC2]'
-                                }`}
-                              >
-                                {story.title}
-                              </p>
-                              <p className="mt-1 text-[11px] text-[#857C6F]">{story.readTime} read</p>
-                            </div>
-                          </div>
+                      <div key={act}>
+                        <p className="px-2.5 pb-2 text-[11px] font-medium tracking-[0.04em] text-[#C6B292]">
+                          {act}
+                        </p>
+                        <ol className="divide-y divide-[#EAE4D9]/8 border-t border-[#EAE4D9]/10">
+                          {chapters.map((story) => {
+                            const isActive = story.id === activeStory.id;
+                            const isSaved = savedIds.includes(story.id);
+                            const isRead = readIds.includes(story.id);
 
-                          <div className="mt-1.5 flex items-center gap-1.5 shrink-0">
-                            {isRead && (
-                              <Check
-                                className="h-3.5 w-3.5 text-[#C6B292]"
-                                strokeWidth={1.75}
-                                aria-label="Read"
-                              />
-                            )}
-                            {isSaved && (
-                              <Bookmark
-                                className="h-3.5 w-3.5 text-[#B9382C]"
-                                strokeWidth={1.75}
-                                fill="currentColor"
-                                aria-label="Saved"
-                              />
-                            )}
-                          </div>
-                        </button>
-                      </li>
+                            return (
+                              <li key={story.id}>
+                                <button
+                                  type="button"
+                                  onClick={() => selectStory(story.id, false)}
+                                  className={`flex w-full items-start justify-between gap-3 px-2.5 py-3.5 text-left transition-colors duration-150 cursor-pointer ${
+                                    isActive
+                                      ? 'bg-[#1A1714] text-[#F2ECE2]'
+                                      : 'text-[#A69D8F] hover:bg-[#141210] hover:text-[#EAE4D9]'
+                                  }`}
+                                >
+                                  <div className="flex min-w-0 items-baseline gap-3">
+                                    <span
+                                      className={`font-mono text-[11px] tabular-nums shrink-0 ${
+                                        isActive ? 'text-[#B9382C]' : 'text-[#857C6F]'
+                                      }`}
+                                    >
+                                      {story.number}
+                                    </span>
+                                    <div className="min-w-0">
+                                      <p
+                                        className={`font-display text-[1.2rem] leading-snug ${
+                                          isActive ? 'text-[#F2ECE2]' : 'text-[#D7CFC2]'
+                                        }`}
+                                      >
+                                        {story.title}
+                                      </p>
+                                      <p className="mt-0.5 text-[11px] text-[#857C6F]">
+                                        {story.focus}
+                                      </p>
+                                    </div>
+                                  </div>
+
+                                  <div className="mt-1.5 flex items-center gap-1.5 shrink-0">
+                                    {isRead && (
+                                      <Check
+                                        className="h-3.5 w-3.5 text-[#C6B292]"
+                                        strokeWidth={1.75}
+                                        aria-label="Read"
+                                      />
+                                    )}
+                                    {isSaved && (
+                                      <Bookmark
+                                        className="h-3.5 w-3.5 text-[#B9382C]"
+                                        strokeWidth={1.75}
+                                        fill="currentColor"
+                                        aria-label="Saved"
+                                      />
+                                    )}
+                                  </div>
+                                </button>
+                              </li>
+                            );
+                          })}
+                        </ol>
+                      </div>
                     );
                   })}
-                </ol>
+                </div>
               </aside>
 
               <div className="lg:col-span-8">

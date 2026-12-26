@@ -24,8 +24,8 @@ export interface DossierEntry {
 }
 
 export const DOSSIER_ENTRIES: DossierEntry[] = [
-  { label: 'Title', value: 'Valkyre Noir' },
-  { label: 'Character', value: 'Nuir' },
+  { label: 'Title', value: 'Valkyre Niur' },
+  { label: 'Character', value: 'Niur' },
   { label: 'Setting', value: 'Dhaka, Bangladesh' },
   { label: 'Length', value: 'Seven Short Chapters' },
 ];
@@ -33,5 +33,5 @@ export const DOSSIER_ENTRIES: DossierEntry[] = [
 export const INTRODUCTION_PARAGRAPHS: string[] = [
   'Three acts. Seven chapters. A bright Friday afternoon with yellow chalk along a balcony railing—before a single phone call empties out a crowded flat in Mirpur.',
   'Inside these pages are the people who stayed in photographs rather than doorways, the mornings stuck behind Farmgate traffic with a brown report file, the mistakes that hurt, and the tired girl who snapped once in a clinic corridor and hated herself for it.',
-  'Not a superhero. Just Nuir—breaking quietly, rebuilding slowly under a yellow desk lamp, and remembering who handed her ginger tea in the rain.',
+  'Not a superhero. Just Niur—breaking quietly, rebuilding slowly under a yellow desk lamp, and remembering who handed her ginger tea in the rain.',
 ];

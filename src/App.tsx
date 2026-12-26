@@ -12,8 +12,8 @@ import {
 
 type FilterTab = 'All' | 'Saved';
 
-const STORAGE_SAVED_KEY = 'valkyre-noir-saved';
-const STORAGE_READ_KEY = 'valkyre-noir-read';
+const STORAGE_SAVED_KEY = 'valkyre-niur-saved';
+const STORAGE_READ_KEY = 'valkyre-niur-read';
 
 function loadStringArray(key: string): string[] {
   try {
@@ -184,7 +184,7 @@ export default function App() {
                   </p>
 
                   <h1 className="mt-4 font-display text-[clamp(3.25rem,6.4vw,5.6rem)] font-medium leading-[0.94] tracking-[-0.015em] text-[#F2ECE2]">
-                    Valkyre Noir
+                    Valkyre Niur
                   </h1>
 
                   <p className="mt-4 font-display text-[clamp(1.3rem,2.2vw,1.85rem)] italic leading-snug text-[#C6B292]">
@@ -194,7 +194,7 @@ export default function App() {
                   <div className="mt-7 h-px w-24 bg-[#B9382C]" aria-hidden="true" />
 
                   <p className="mt-7 max-w-[56ch] text-[16.5px] leading-[1.8] tracking-[0.01em] text-[#D7CFC2]">
-                    Told across three acts and seven chapters—following Nuir through anger,
+                    Told across three acts and seven chapters—following Niur through anger,
                     exhaustion, bad bets, stubborn nights under a desk lamp, and a quiet return to
                     the corner tea stall where it began.
                   </p>
@@ -221,9 +221,9 @@ export default function App() {
               <div className="flex flex-col lg:col-span-5">
                 <ArchivalImage
                   src={ASSETS.portrait}
-                  alt="Painted portrait of Nuir standing on a damp Dhaka balcony at dusk"
+                  alt="Painted portrait of Niur standing on a damp Dhaka balcony at dusk"
                   figureLabel="Fig. 1"
-                  caption="Nuir, dusk balcony after monsoon rain."
+                  caption="Niur, dusk balcony after monsoon rain."
                   aspectClass="aspect-[3/4] lg:flex-1 lg:aspect-auto lg:min-h-[430px]"
                   imgClassName="object-cover object-top scale-[1.02]"
                   containerClassName="h-full"
@@ -485,7 +485,7 @@ export default function App() {
                 About the Story
               </h2>
               <p className="text-xs tracking-[0.03em] text-[#857C6F]">
-                Valkyre Noir · Dhaka
+                Valkyre Niur · Dhaka
               </p>
             </div>
 
@@ -510,7 +510,7 @@ export default function App() {
 
                 <ArchivalImage
                   src={ASSETS.rooftop}
-                  alt="Nuir standing peacefully on a concrete Dhaka rooftop at dawn after monsoon rain"
+                  alt="Niur standing peacefully on a concrete Dhaka rooftop at dawn after monsoon rain"
                   figureLabel="Fig. 2"
                   caption="Morning over Dhaka after the rain."
                   aspectClass="aspect-[16/9]"
@@ -524,7 +524,7 @@ export default function App() {
       <footer className="border-t border-[#EAE4D9]/12 bg-[#0E0D0C]">
         <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-4 px-6 py-8 text-xs text-[#857C6F] sm:flex-row sm:items-center md:px-10">
           <p className="font-display text-base tracking-[0.02em] text-[#C6B292]">
-            Valkyre Noir
+            Valkyre Niur
           </p>
           <div className="flex flex-wrap items-center gap-5">
             <a href="#top" className="transition-colors hover:text-[#EAE4D9]">

@@ -15,7 +15,7 @@ export function TopBar({ scrollProgress, savedCount, onRandomStory, onOpenSaved 
           href="#top"
           className="font-display text-2xl font-medium tracking-[0.02em] text-[#EAE4D9] whitespace-nowrap shrink-0 transition-colors hover:text-[#C6B292] focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-[#C6B292]"
         >
-          Valkyre Noir
+          Valkyre Niur
         </a>
 
         <nav aria-label="Primary sections" className="hidden items-center gap-7 md:flex">
